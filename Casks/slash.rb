@@ -7,8 +7,8 @@
 # copies this file to the tap as Casks/slash.rb. Change anything else in
 # Slash's own repo, not in the tap, or the next release puts the old file back.
 cask "slash" do
-  version "1.1"
-  sha256 "62381f7ccff45bcbd0ce7dae158944c6977ac8385ab5f7efe4b1eb3643108a27"
+  version "1.2"
+  sha256 "ed77e8e10bc627f930368c9c55f0a2ba2f365ac521e2d29b6e58d358bb27104b"
 
   url "https://github.com/astrit/slash-releases/releases/download/mac-v#{version}/Slash-#{version}.dmg"
   name "Slash"
